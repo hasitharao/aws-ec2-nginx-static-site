@@ -225,3 +225,5 @@ Terminate rather than stop: a stopped instance still has storage attached, and s
 This project is based on the roadmap.sh project: cd ~/aws-ec2-nginx-static-site
 printf '\n---\n\nThis project is based on the roadmap.sh project: %s\n' "$(pbpaste)" >> README.md
 tail -4 README.md
+
+Project page: https://roadmap.sh/projects/ec2-instance
