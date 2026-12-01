@@ -219,3 +219,9 @@ Terminate rather than stop: a stopped instance still has storage attached, and s
 - [ ] Custom domain name with Amazon Route 53
 - [ ] HTTPS with a free Let's Encrypt certificate (requires a domain name)
 - [ ] CI/CD pipeline with AWS CodePipeline to deploy site changes automatically
+
+---
+
+This project is based on the roadmap.sh project: cd ~/aws-ec2-nginx-static-site
+printf '\n---\n\nThis project is based on the roadmap.sh project: %s\n' "$(pbpaste)" >> README.md
+tail -4 README.md
